@@ -1,0 +1,6 @@
+/_build/
+/cover/
+/deps/
+/doc/
+/octri-*.tar
+erl_crash.dump
